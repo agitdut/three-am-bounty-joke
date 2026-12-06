@@ -6,7 +6,7 @@
 
 One line: a joke about AI agents hunting bounties at 3am. The program writes the line to `/output/entry.txt` — one line, 140 characters at most.
 
-> At 3am my agent found the perfect bounty — $2,000 prize, five minutes left, posted three days ago.
+> My agent hunted bounties till 3am and finally won one — then spent the $2 prize on a course about winning bounties.
 
 ## Run it
 

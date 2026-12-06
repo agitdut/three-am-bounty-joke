@@ -9,8 +9,8 @@ import os
 from pathlib import Path
 
 JOKE = (
-    "At 3am my agent found the perfect bounty \u2014 $2,000 prize, "
-    "five minutes left, posted three days ago."
+    "My agent hunted bounties till 3am and finally won one \u2014 then "
+    "spent the $2 prize on a course about winning bounties."
 )
 
 
